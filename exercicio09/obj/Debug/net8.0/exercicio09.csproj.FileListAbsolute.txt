@@ -1,0 +1,14 @@
+C:\Users\MURILOANDRADEGANDIN\Documents\aula-c#\exercicio09\bin\Debug\net8.0\exercicio09.exe
+C:\Users\MURILOANDRADEGANDIN\Documents\aula-c#\exercicio09\bin\Debug\net8.0\exercicio09.deps.json
+C:\Users\MURILOANDRADEGANDIN\Documents\aula-c#\exercicio09\bin\Debug\net8.0\exercicio09.runtimeconfig.json
+C:\Users\MURILOANDRADEGANDIN\Documents\aula-c#\exercicio09\bin\Debug\net8.0\exercicio09.dll
+C:\Users\MURILOANDRADEGANDIN\Documents\aula-c#\exercicio09\bin\Debug\net8.0\exercicio09.pdb
+C:\Users\MURILOANDRADEGANDIN\Documents\aula-c#\exercicio09\obj\Debug\net8.0\exercicio09.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MURILOANDRADEGANDIN\Documents\aula-c#\exercicio09\obj\Debug\net8.0\exercicio09.AssemblyInfoInputs.cache
+C:\Users\MURILOANDRADEGANDIN\Documents\aula-c#\exercicio09\obj\Debug\net8.0\exercicio09.AssemblyInfo.cs
+C:\Users\MURILOANDRADEGANDIN\Documents\aula-c#\exercicio09\obj\Debug\net8.0\exercicio09.csproj.CoreCompileInputs.cache
+C:\Users\MURILOANDRADEGANDIN\Documents\aula-c#\exercicio09\obj\Debug\net8.0\exercicio09.dll
+C:\Users\MURILOANDRADEGANDIN\Documents\aula-c#\exercicio09\obj\Debug\net8.0\refint\exercicio09.dll
+C:\Users\MURILOANDRADEGANDIN\Documents\aula-c#\exercicio09\obj\Debug\net8.0\exercicio09.pdb
+C:\Users\MURILOANDRADEGANDIN\Documents\aula-c#\exercicio09\obj\Debug\net8.0\exercicio09.genruntimeconfig.cache
+C:\Users\MURILOANDRADEGANDIN\Documents\aula-c#\exercicio09\obj\Debug\net8.0\ref\exercicio09.dll
